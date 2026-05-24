@@ -18,15 +18,15 @@ applications using the NeurIPS 2022 Bank Account Fraud Dataset (1 million transa
 fraud-detection/
 │
 ├── data/
-│   └── Base.csv              # NeurIPS 2022 BAF dataset (not tracked in git)
+│   └── Base.csv              
 │
 ├── models/
-│   ├── fraud_model.pkl       # trained XGBoost classifier
-│   ├── scaler.pkl            # fitted StandardScaler
-│   └── threshold.json        # decision threshold (0.3)
+│   ├── fraud_model.pkl       
+│   ├── scaler.pkl           
+│   └── threshold.json        
 │
-├── fraud-detection.ipynb     # full pipeline notebook (EDA → model → evaluation)
-├── api.py                    # FastAPI prediction API
+├── fraud-detection.ipynb     
+├── api.py                    
 └── README.md
 
 
