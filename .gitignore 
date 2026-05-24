@@ -1,0 +1,10 @@
+# data files — too large for GitHub
+data/
+
+# python cache
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+
+# environment
+.env
